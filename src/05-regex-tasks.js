@@ -5,7 +5,9 @@
  *                                                                                           *
  * You can use the next web site in order to check and build regexps:                        *
  * https://regexr.com                                                                        *
- *                                                                                           *
+ * 
+ * 
+ * Меняем название тк я поставила не то ¯\_(ツ)_/¯                                           *
  ******************************************************************************************* */
 
 /**
@@ -45,3 +47,4 @@ module.exports = {
   getRegexForPitSpot,
   getPasswordValidator,
 };
+
